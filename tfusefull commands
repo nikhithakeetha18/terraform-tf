@@ -1,0 +1,12 @@
+terrform init
+terraform plan
+terraform apply
+terrform fmt
+terraform show 
+tf show -json
+terrform providers
+terrform providers mirror
+terrform apply -refresh -only
+apt update 
+apt install graph viz -y
+terraform graph | dot -Tsvg > graph.svg
